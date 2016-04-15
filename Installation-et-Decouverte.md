@@ -13,7 +13,7 @@ Vous avez donc installé la base de donnée.
 
 ### Tout d'abord créez votre page. 
 
-Pour exemple créons une page sous l'`ARC HTML` (ARC est le nom des fragments du registre, cela permet définir un fichier de rendu pour un type de fichier demandé depuis l'URI dont la source reel est contenu dans un dossier. Soit l'`ARC HTML` ouvre tous les fichiers contenu dans le dossier `./html` de la racine et ont pour extension `.html.php`).
+Pour exemple créons une page sous l'`ARC HTML` (ARC est le nom des fragments du registre, cela permet définir un fichier de rendu pour un type de fichier demandé depuis l'URI dont la source reel est contenu dans un dossier sur votre serveur. Soit l'`ARC HTML` ouvre tous les fichiers contenu dans le dossier `./html` en respectant l'architecture des dossier content dans `./html` de la racine et ont pour extension `.html.php`).
 Ainsi ouvrons le dossier `./html` créons un fichier `test.html.php` qui sera accessible via l'url `www.exemple.com/ggn_folder/test.html`, pas de `.php`à la fin pour l'URL.
 
 ### Paramétrez le "BootOn"
@@ -29,7 +29,7 @@ par
 
 `"{%HTTP_HOST%}test.html"`
 
-Ainsi vous accédez directement à `test.html` contenu dans `./html/test.html.php`
+Ainsi vous accédez directement à `test.html` contenu dans `./html` de la racine de GGN
 
 
 //YannCarter
