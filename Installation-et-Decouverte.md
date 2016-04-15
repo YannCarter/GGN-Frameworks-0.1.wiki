@@ -22,11 +22,11 @@ Accédez au dossier suivant `./cores/system/storages/data/ggn.core/variables/nat
 `{"header":{"name":"Gougnon Core Storages","version":"0.1","versionUpdate":"0.1.150218.1549"},"option":{"row":1,"column":["VALUE","COMMENT","TIME","AVAILABLE"]},"data":[[false,"URL de démarrage du site",1433853369,1]],"footer":{"time":1433853369}}`
 
 Remplacez le `false` dans le code suivant
-> ..."data":[[false,"URL de démarrage du site",1433853369,1]]...
+`..."data":[[false,"URL de démarrage du site",1433853369,1]]...`
 
 par 
 
-> `"{%HTTP_HOST%}test.html"`
+`"{%HTTP_HOST%}test.html"`
 
 Ainsi vous directement sur `test.html`
 
