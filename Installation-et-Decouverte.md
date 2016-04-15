@@ -21,7 +21,8 @@ Ainsi ouvrons le dossier `./html` créons un fichier `test.html.php` qui sera ac
 Accédez au dossier suivant `./cores/system/storages/data/ggn.core/variables/natives` puis le fichier `.DAT.BootOn.ggn-storage.php`, vous obtiendrez le code suivant : 
 `{"header":{"name":"Gougnon Core Storages","version":"0.1","versionUpdate":"0.1.150218.1549"},"option":{"row":1,"column":["VALUE","COMMENT","TIME","AVAILABLE"]},"data":[[false,"URL de démarrage du site",1433853369,1]],"footer":{"time":1433853369}}`
 
-Remplacez le `false` dans le code suivant
+Remplacez le `false` dans le code suivant : 
+
 `..."data":[[false,"URL de démarrage du site",1433853369,1]]...`
 
 par 
