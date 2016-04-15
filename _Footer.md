@@ -1,1 +1,1 @@
-GGN Frameworks 0.1 est sous la licence MIT license, Copyright (c) 2013 Yannick GOBOU
+GGN Frameworks 0.1 est sous la licence MIT license, par Yannick GOBOU
