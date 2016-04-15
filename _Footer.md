@@ -1,1 +1,0 @@
-Copyright (c) 2013 Yannick GOBOU, License : The MIT License
